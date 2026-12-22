@@ -64,34 +64,16 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 
 ## ✨ Fitur Utama
 
-![Halaman utama Kasirindo](docs/images/01-halaman-utama.png)
-
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 📦 1. Pengelolaan Produk
 
-![Halaman kelola produk](docs/images/02-halaman-kelola-produk.png)
-
 - Menampilkan daftar produk dari database.
-
-![Daftar produk](docs/images/02-halaman-kelola-produk.png)
 - Menambahkan produk baru.
-
-![Form tambah produk](docs/images/03-form-tambah-produk.png)
-
-![Produk berhasil ditambahkan](docs/images/04-produk-berhasil-ditambahkan.png)
 - Mengubah nama produk, harga, dan stok.
-
-![Form ubah produk](docs/images/05-form-ubah-produk.png)
-
-![Produk berhasil diubah](docs/images/06-produk-berhasil-diubah.png)
 - Menghapus produk yang dipilih.
-
-![Konfirmasi hapus produk](docs/images/07-konfirmasi-hapus-produk.png)
-
-![Produk berhasil dihapus](docs/images/08-produk-berhasil-dihapus.png)
 - Menampilkan data dalam `JTable`.
 - Memuat ulang tabel setelah perubahan data.
 
@@ -100,8 +82,6 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 
 ### 🧾 2. Transaksi Penjualan
 
-![Halaman transaksi](docs/images/09-halaman-transaksi.png)
-
 - Mengambil pilihan produk dari database.
 - Memasukkan jumlah produk yang dibeli.
 - Menambahkan produk ke keranjang.
@@ -109,8 +89,6 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 - Menghitung subtotal setiap produk.
 - Menghitung total harga transaksi.
 - Menyimpan transaksi dan detail transaksi.
-
-![Transaksi berhasil disimpan](docs/images/10-transaksi-berhasil-disimpan.png)
 - Mengurangi stok produk setelah transaksi berhasil.
 
 </td>
@@ -139,6 +117,64 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 
 </td>
 </tr>
+</table>
+
+
+---
+
+## 🖼️ Tampilan Aplikasi
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Halaman Utama</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 220831.png" alt="Halaman utama Kasirindo" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Daftar Produk</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221014.png" alt="Daftar produk Kasirindo" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Form Tambah Produk</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221212.png" alt="Form tambah produk" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Produk Berhasil Ditambahkan</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221222.png" alt="Produk berhasil ditambahkan" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Form Ubah Produk</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221501.png" alt="Form ubah produk" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Produk Berhasil Diubah</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221510.png" alt="Produk berhasil diubah" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Konfirmasi Hapus Produk</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221524.png" alt="Konfirmasi hapus produk" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Produk Berhasil Dihapus</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221533.png" alt="Produk berhasil dihapus" width="100%">
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <strong>Halaman Transaksi dan Keranjang</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221329.png" alt="Halaman transaksi dan keranjang" width="100%">
+    </td>
+    <td width="50%" align="center" valign="top">
+      <strong>Transaksi Berhasil Disimpan</strong><br>
+      <img src="GUIPBOsc/Screenshot 2026-12-22 221402.png" alt="Transaksi berhasil disimpan" width="100%">
+    </td>
+  </tr>
 </table>
 
 ---

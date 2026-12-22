@@ -64,16 +64,34 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 
 ## ✨ Fitur Utama
 
+![Halaman utama Kasirindo](docs/images/01-halaman-utama.png)
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 📦 1. Pengelolaan Produk
 
+![Halaman kelola produk](docs/images/02-halaman-kelola-produk.png)
+
 - Menampilkan daftar produk dari database.
+
+![Daftar produk](docs/images/02-halaman-kelola-produk.png)
 - Menambahkan produk baru.
+
+![Form tambah produk](docs/images/03-form-tambah-produk.png)
+
+![Produk berhasil ditambahkan](docs/images/04-produk-berhasil-ditambahkan.png)
 - Mengubah nama produk, harga, dan stok.
+
+![Form ubah produk](docs/images/05-form-ubah-produk.png)
+
+![Produk berhasil diubah](docs/images/06-produk-berhasil-diubah.png)
 - Menghapus produk yang dipilih.
+
+![Konfirmasi hapus produk](docs/images/07-konfirmasi-hapus-produk.png)
+
+![Produk berhasil dihapus](docs/images/08-produk-berhasil-dihapus.png)
 - Menampilkan data dalam `JTable`.
 - Memuat ulang tabel setelah perubahan data.
 
@@ -82,6 +100,8 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 
 ### 🧾 2. Transaksi Penjualan
 
+![Halaman transaksi](docs/images/09-halaman-transaksi.png)
+
 - Mengambil pilihan produk dari database.
 - Memasukkan jumlah produk yang dibeli.
 - Menambahkan produk ke keranjang.
@@ -89,6 +109,8 @@ Pengguna dapat melihat dan mengelola daftar produk, memasukkan produk ke keranja
 - Menghitung subtotal setiap produk.
 - Menghitung total harga transaksi.
 - Menyimpan transaksi dan detail transaksi.
+
+![Transaksi berhasil disimpan](docs/images/10-transaksi-berhasil-disimpan.png)
 - Mengurangi stok produk setelah transaksi berhasil.
 
 </td>
